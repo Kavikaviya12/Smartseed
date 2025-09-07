@@ -1,0 +1,101 @@
+/* JsInterviewQA.css */
+
+/* Main page wrapper with background */
+.interview-page {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 30px;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  line-height: 1.7;
+  color: #ffffff;
+  position: relative;
+
+  /* Background image */
+  background: url("https://images.unsplash.com/photo-1551033406-611cf9d25b71?auto=format&fit=crop&w=1470&q=80") no-repeat center center/cover;
+  background-blend-mode: overlay;
+}
+
+/* Back button at top-left */
+.interview-btn {
+  position: fixed; /* fixed instead of absolute */
+  top: 20px;
+  left: 20px;
+  display: inline-block;
+  padding: 10px 16px;
+  background: rgba(10, 34, 253, 0.85);
+  color: #fff;
+  border-radius: 6px;
+  text-decoration: none;
+  font-weight: 500;
+  transition: all 0.3s ease;
+  z-index: 1000; /* ensures it stays above other content */
+}
+
+.interview-btn:hover {
+  background: rgba(29, 44, 253, 0.95);
+}
+
+/* Page title */
+.interview-page h1 {
+  font-size: 2rem;
+  text-align: center;
+  margin-bottom: 30px;
+  text-shadow: 2px 2px 6px rgba(0,0,0,0.7);
+}
+
+/* Box for each question and answer */
+.interview-box {
+  background: rgba(255,255,255,0.25);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  border-radius: 12px;
+  padding: 20px;
+  margin-bottom: 25px;
+  backdrop-filter: blur(6px);
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+  transition: transform 0.2s ease-in-out, box-shadow 0.3s;
+}
+.interview-box:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 16px rgba(0,0,0,0.25);
+}
+
+.interview-box h2 {
+  margin-bottom: 12px;
+  color: #fff;
+  text-shadow: 1px 1px 3px rgba(0,0,0,0.6);
+}
+
+.interview-box p {
+  margin-top: 10px;
+  color: #f0f0f0;
+  line-height: 1.6;
+}
+
+/* Navigation buttons */
+.nav-buttons {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 20px;
+}
+
+.prev-btn, .next-btn {
+  padding: 12px 20px;
+  background: rgba(10, 34, 253, 0.85);
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.prev-btn:disabled {
+  background: rgba(10,34,253,0.4);
+  cursor: not-allowed;
+}
+
+.prev-btn:hover:not(:disabled),
+.next-btn:hover {
+  background: rgba(29,44,253,0.95);
+  transform: translateY(-2px);
+}

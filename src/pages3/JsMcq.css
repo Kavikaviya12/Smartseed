@@ -1,0 +1,120 @@
+/* JsMCQ.css */
+
+/* Main wrapper */
+.mcq-page {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 30px;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  line-height: 1.6;
+  color: #fff;
+  position: relative;
+
+  /* Background image */
+  background: url("https://images.unsplash.com/photo-1551033406-611cf9d25b71?auto=format&fit=crop&w=1470&q=80") no-repeat center center/cover;
+  background-blend-mode: overlay;
+  min-height: 100vh;
+}
+
+/* Back button */
+.mcq-btn {
+  position: fixed;
+  top: 15px;
+  left: 15px;
+  padding: 10px 16px;
+  background: rgba(10, 34, 253, 0.85);
+  color: #fff;
+  border-radius: 6px;
+  text-decoration: none;
+  font-weight: 500;
+  transition: all 0.3s ease;
+  z-index: 1000;
+}
+.mcq-btn:hover {
+  background: rgba(29,44,253,0.95);
+}
+
+/* Page title */
+.mcq-page h1 {
+  font-size: 2rem;
+  text-align: center;
+  margin-bottom: 30px;
+  text-shadow: 2px 2px 6px rgba(0,0,0,0.7);
+}
+
+/* Question box */
+.question-box, .score-box {
+  background: rgba(255,255,255,0.25);
+  border: 1px solid rgba(255,255,255,0.3);
+  border-radius: 12px;
+  padding: 25px;
+  margin-bottom: 25px;
+  backdrop-filter: blur(6px);
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+  transition: transform 0.2s ease-in-out, box-shadow 0.3s;
+}
+.question-box:hover, .score-box:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 16px rgba(0,0,0,0.25);
+}
+
+/* Question heading */
+.question-box h2 {
+  margin-bottom: 20px;
+  color: #fff;
+  text-shadow: 1px 1px 3px rgba(0,0,0,0.6);
+}
+
+/* Options list */
+.question-box ul {
+  list-style: none;
+  padding: 0;
+  margin-bottom: 20px;
+}
+.question-box ul li {
+  background: rgba(0,0,0,0.3);
+  padding: 12px 16px;
+  margin-bottom: 10px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+.question-box ul li:hover {
+  background: rgba(0,0,0,0.5);
+}
+.question-box ul li.selected {
+  background: #1e90ff;
+  color: #fff;
+  font-weight: 600;
+}
+
+/* Next / Finish button */
+.next-btn {
+  padding: 12px 20px;
+  background: rgba(10, 34, 253, 0.85);
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+.next-btn:hover {
+  background: rgba(29,44,253,0.95);
+  transform: translateY(-2px);
+}
+.next-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* Score box */
+.score-box h2 {
+  text-align: center;
+  margin-bottom: 15px;
+}
+.score-box p {
+  text-align: center;
+  font-size: 1.2rem;
+  margin-bottom: 20px;
+}

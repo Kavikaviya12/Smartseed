@@ -1,0 +1,113 @@
+/* Whole page */
+.settings-page {
+  min-height: 100vh;
+  padding: 30px;
+  font-family: "Segoe UI", sans-serif;
+  background: linear-gradient(135deg, #4b6cb7, #182848);
+  color: #fff;
+}
+
+/* Dark Mode */
+.settings-page.dark {
+  background: linear-gradient(135deg, #1a1a1a, #000);
+  color: #eee;
+}
+
+/* Back button */
+.settings-back-btn {
+  position: fixed;
+  top: 20px;
+  left: 20px;
+  padding: 10px 16px;
+  background: rgba(10, 34, 253, 0.85);
+  color: #fff;
+  border-radius: 6px;
+  text-decoration: none;
+  font-weight: 500;
+  display: flex;
+  align-items: center;
+  transition: all 0.3s ease;
+  z-index: 1000;
+}
+.settings-back-btn:hover {
+  background: rgba(29, 44, 253, 0.95);
+}
+
+/* Title */
+.settings-page h1 {
+  text-align: center;
+  margin-top: 70px;
+  font-size: 2.2rem;
+  text-shadow: 2px 2px 6px rgba(0, 0, 0, 0.6);
+}
+
+/* Section */
+.settings-section {
+  margin: 25px auto;
+  padding: 20px;
+  max-width: 500px;
+  background: rgba(255, 255, 255, 0.08);
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.4);
+}
+.settings-section h2 {
+  font-size: 1.4rem;
+  margin-bottom: 15px;
+  color: #ffdd57;
+  display: flex;
+  align-items: center;
+}
+
+/* Label + input */
+.settings-section label {
+  display: flex;
+  align-items: center;
+  font-size: 1rem;
+  margin: 12px 0;
+  gap: 8px;
+}
+.settings-section input[type="text"],
+.settings-section input[type="email"],
+.settings-section input[type="password"] {
+  flex: 1;
+  padding: 10px;
+  margin-left: 6px;
+  border: none;
+  border-radius: 6px;
+  outline: none;
+  background: rgba(255, 255, 255, 0.15);
+  color: #fff;
+}
+.settings-section input::placeholder {
+  color: #ddd;
+}
+
+/* Save buttons */
+.save-btn {
+  margin-top: 15px;
+  padding: 10px 18px;
+  border: none;
+  border-radius: 8px;
+  background: #ffdd57;
+  color: #000;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+.save-btn:hover {
+  background: #ffc107;
+  transform: translateY(-2px);
+}
+
+/* Theme toggle */
+.theme-toggle {
+  display: flex;
+  align-items: center;
+  cursor: pointer;
+  font-weight: 500;
+  gap: 8px;
+}
+.theme-toggle input {
+  margin-right: 10px;
+  transform: scale(1.3);
+}

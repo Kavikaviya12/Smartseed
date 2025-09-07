@@ -1,0 +1,82 @@
+/* Full page container */
+/* Full page container */
+.css-page {
+  min-height: 100vh;
+  background: linear-gradient(135deg, rgba(0, 0, 0, 0.8), rgba(109, 213, 237, 0.8)),
+              url("https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=1600&q=80");
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 40px 20px;
+  font-family: "Poppins", sans-serif;
+}
+
+
+/* Heading */
+.css-page h1 {
+  font-size: 2.5rem;
+  color: white;
+  margin-bottom: 40px;
+  text-shadow: 1px 1px 4px rgba(0, 0, 0, 0.3);
+}
+
+/* Back Button */
+.back-btn {
+  position: absolute;
+  top: 20px;
+  left: 20px;
+  background: white;
+  color: #2193b0;
+  padding: 10px 16px;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: bold;
+  text-decoration: none;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+
+.back-btn:hover {
+  background: #2193b0;
+  color: white;
+  transform: scale(1.05);
+}
+
+/* Button Grid */
+.button-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); /* all same width */
+  gap: 20px;
+  width: 100%;
+  max-width: 900px;
+}
+
+/* Section Buttons */
+.css-btn {
+  background: white;
+  padding: 18px 20px;
+  border-radius: 12px;
+  text-align: center;
+  font-size: 18px;
+  font-weight: 600;
+  text-decoration: none;
+  color: #333;
+  box-shadow: 0 6px 12px rgba(0,0,0,0.15);
+  transition: all 0.3s ease;
+
+  /* 🔹 Equal Width */
+  width: 100%;           /* Take full grid column */
+  box-sizing: border-box;
+}
+
+
+.css-btn:hover {
+  background: #6dd5ed;
+  color: white;
+  transform: translateY(-5px);
+}

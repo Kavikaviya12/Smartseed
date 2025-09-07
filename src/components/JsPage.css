@@ -1,0 +1,101 @@
+/* JsPage.css */
+
+/* Full-page wrapper with background image */
+.js-page {
+  width: 100%;
+  min-height: 100vh;                /* Full viewport height */
+  padding: 30px;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  line-height: 1.7;
+  color: #fff;
+  position: relative;
+
+  /* Background image full page */
+  background: url("https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1470&q=80") no-repeat center center/cover;
+  background-attachment: fixed;     /* Optional: parallax effect */
+  
+  /* Overlay for readability */
+  background-color: rgba(0, 0, 0, 0.4);
+  background-blend-mode: overlay;
+}
+
+/* Back button - top left corner */
+.back-btn {
+  position: fixed;
+  top: 15px;
+  left: 15px;
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  gap: 6px;                        /* icon + text spacing */
+  padding: 10px 16px;
+  background: rgba(10, 34, 253, 0.85);
+  color: #fff;
+  border-radius: 6px;
+  text-decoration: none;
+  font-size: 15px;
+  font-weight: 500;
+  box-shadow: 0 3px 8px rgba(0,0,0,0.3);
+  transition: all 0.3s ease;
+}
+.back-btn:hover {
+  background: rgba(29, 44, 253, 0.95);
+  transform: translateY(-2px);
+}
+
+/* Page title */
+.js-page h1 {
+  font-size: 2.2rem;
+  color: #fff;
+  margin-bottom: 40px;
+  text-align: center;
+  text-shadow: 2px 2px 6px rgba(0,0,0,0.7);
+}
+
+/* Grid layout for JS buttons */
+.button-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 20px;
+  justify-items: center;
+}
+
+/* Professional Button / Card style */
+.js-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 90px;
+  width: 100%;
+  margin-inline-start: 370px;
+  max-width: 250px;
+  text-align: center;
+  background: rgba(255, 255, 255, 0.25);  /* semi-transparent card */
+  border: 1px solid rgba(255,255,255,0.3);
+  border-radius: 14px;
+  padding: 20px;
+  color: #000;
+  font-weight: 600;
+  text-decoration: none;
+  font-size: 16px;
+  box-shadow: 0 6px 16px rgba(0,0,0,0.25);     /* Glass effect */
+  transition: transform 0.3s ease, background 0.3s, box-shadow 0.3s;
+}
+.js-btn:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 22px rgba(0,0,0,0.35);
+  background: rgba(255, 255, 255, 0.45);
+  color: #111;
+}
+
+/* Optional: subtle color variations per button for professional look */
+.js-btn:nth-child(1) { background: rgb(255, 184, 77); }
+.js-btn:nth-child(2) { background: rgb(129, 212, 250); }
+.js-btn:nth-child(3) { background: rgb(174, 213, 129); }
+.js-btn:nth-child(4) { background: rgb(244, 143, 177); }
+.js-btn:nth-child(5) { background: rgb(186, 104, 200); }
+.js-btn:nth-child(6) { background: rgb(255, 137, 101); }
+.js-btn:nth-child(7) { background: rgb(79, 194, 247); }
+.js-btn:nth-child(8) { background: rgb(255, 168, 38); } /* Projects */
+.js-btn:nth-child(9) { background: rgb(129, 212, 250); } /* MCQ */
+.js-btn:nth-child(10) { background: rgb(129, 199, 132); } /* Interview Q&A */

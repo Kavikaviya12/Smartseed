@@ -1,0 +1,109 @@
+/* Main page wrapper */
+.boxmodel-page {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 30px;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  min-height: 100vh;
+  line-height: 1.7;
+  color: #ffffff;
+  position: relative;
+}
+
+/* Back button (fixed top-left) */
+.boxmodel-btn {
+  position: fixed;
+  top: 20px;
+  left: 20px;
+  padding: 10px 16px;
+  background: rgba(10, 34, 253, 0.7);
+  color: #fff;
+  border-radius: 8px;
+  text-decoration: none;
+  font-size: 14px;
+  transition: 0.3s;
+  z-index: 1000;
+}
+.boxmodel-btn:hover {
+  background: rgba(29, 44, 253, 0.9);
+}
+
+/* Title */
+.boxmodel-page h1 {
+  font-size: 2.2rem;
+  color: #fff;
+  margin-bottom: 30px;
+  text-align: center;
+  text-shadow: 0 2px 6px rgba(0, 0, 0, 0.3);
+}
+
+/* Transparent Section Card */
+.boxmodel-box {
+  background: rgba(255, 255, 255, 0.2); /* Transparent */
+  border: 1px solid rgba(255, 255, 255, 0.4);
+  border-radius: 14px;
+  padding: 25px;
+  margin-bottom: 25px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+  backdrop-filter: blur(10px); /* Glass effect */
+  transition: transform 0.2s ease-in-out;
+}
+.boxmodel-box:hover {
+  transform: translateY(-5px);
+}
+.boxmodel-box h2 {
+  margin-bottom: 12px;
+  color: #222;
+}
+
+/* Lists */
+.boxmodel-box ul {
+  margin-left: 20px;
+}
+.boxmodel-box ul li {
+  margin-bottom: 6px;
+}
+
+/* Code blocks */
+pre {
+  background: rgba(0, 0, 0, 0.85);
+  color: #f8f8f2;
+  padding: 14px;
+  border-radius: 8px;
+  overflow-x: auto;
+  margin: 15px 0;
+  font-family: "Courier New", Courier, monospace;
+  font-size: 14px;
+}
+
+/* Inline code */
+code {
+  background: rgba(255, 255, 255, 0.5);
+  padding: 2px 6px;
+  border-radius: 4px;
+  font-family: monospace;
+}
+
+/* Extra Note */
+.note {
+  font-size: 14px;
+  color: #222;
+  margin-top: 8px;
+  font-style: italic;
+}
+
+/* Demo box (Box Model Visualization) */
+.boxmodel-demo {
+  background: lightgray;
+  padding: 20px;
+  border: 5px solid orange;
+  margin: 20px;
+  text-align: center;
+  font-weight: bold;
+  color: #333;
+  border-radius: 6px;
+
+  box-shadow: 
+    0 0 0 20px lightblue inset, /* Padding highlight */
+    0 0 0 40px yellow;          /* Margin highlight */
+}

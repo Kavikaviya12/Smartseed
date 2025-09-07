@@ -1,0 +1,117 @@
+/* ObjectsAndArrays.css */
+
+/* Main wrapper with background image */
+.objects-page {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 30px;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  line-height: 1.7;
+  color: #ffffff;
+  position: relative;
+
+  /* Background image */
+  background: url("https://images.unsplash.com/photo-1551033406-611cf9d25b71?auto=format&fit=crop&w=1470&q=80") no-repeat center center/cover;
+  background-blend-mode: overlay;
+}
+
+/* Back button */
+.objects-btn {
+  position: fixed; /* changed from absolute to fixed */
+  top: 20px;
+  left: 20px;
+  display: inline-block;
+  padding: 10px 16px;
+  background: rgba(10, 34, 253, 0.85);
+  color: #fff;
+  border-radius: 6px;
+  text-decoration: none;
+  font-weight: 500;
+  transition: all 0.3s ease;
+  z-index: 1000; /* ensure it stays above other elements */
+}
+.objects-btn:hover {
+  background: rgba(29, 44, 253, 0.95);
+}  
+
+/* Page title */
+.objects-page h1 {
+  font-size: 2rem;
+  text-align: center;
+  margin-bottom: 30px;
+  text-shadow: 2px 2px 6px rgba(0,0,0,0.7);
+}
+
+/* Box for Objects & Arrays sections */
+.objects-box {
+  background: rgba(255,255,255,0.25);
+  border: 1px solid rgba(255,255,255,0.3);
+  border-radius: 12px;
+  padding: 20px;
+  margin-bottom: 25px;
+  backdrop-filter: blur(6px);
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+  transition: transform 0.2s ease-in-out, box-shadow 0.3s;
+}
+.objects-box:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 16px rgba(0,0,0,0.25);
+}
+
+/* Headings inside boxes */
+.objects-box h2 {
+  margin-bottom: 12px;
+  color: #fff;
+  text-shadow: 1px 1px 3px rgba(0,0,0,0.6);
+}
+
+/* Code blocks */
+.objects-box pre {
+  background: #1e1e1e;
+  color: #f8f8f2;
+  padding: 12px;
+  border-radius: 8px;
+  overflow-x: auto;
+  font-family: "Courier New", monospace;
+  margin: 15px 0;
+}
+
+/* Lists */
+.objects-box ul {
+  margin-left: 20px;
+}
+.objects-box ul li {
+  margin-bottom: 8px;
+}
+
+/* Live demo button */
+.demo-btn {
+  padding: 12px 20px;
+  background: #0078d7;
+  color: #fff;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+.demo-btn:hover {
+  background: #005bb5;
+  transform: translateY(-2px);
+}
+
+/* Next Button */
+.next-btn {
+  display: inline-block;
+  padding: 10px 18px;
+  background: rgba(10, 34, 253, 0.85);
+  color: #fff;
+  border-radius: 6px;
+  text-decoration: none;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+.next-btn:hover {
+  background: rgba(29,44,253,0.95);
+  transform: translateY(-2px);
+}

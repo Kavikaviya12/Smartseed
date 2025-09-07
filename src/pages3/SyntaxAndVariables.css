@@ -1,0 +1,124 @@
+.js-syntax-page {
+  margin: 0 auto;
+  padding: 20px;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  line-height: 1.6; 
+  color: #ffffff;
+  width: 1000px;
+  position: relative;
+
+  /* Background image */
+  background: url("https://images.unsplash.com/photo-1551033406-611cf9d25b71?auto=format&fit=crop&w=1470&q=80") no-repeat center center/cover;
+
+  /* Overlay for readability */
+  background-blend-mode: overlay;
+}
+
+/* Back button - top left corner */
+.js-syntax-btn {
+  position: fixed;
+  top: 10px;
+  left: 10px;
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 14px; /* smaller */
+  background: rgba(10,34,253,0.85);
+  color: #fff;
+  border-radius: 6px;
+  text-decoration: none;
+  font-weight: 500;
+  font-size: 14px; /* smaller */
+  transition: all 0.3s ease;
+}
+.js-syntax-btn:hover {
+  background: rgba(29,44,253,0.95);
+}
+
+/* Page title */
+.js-syntax-page h1 {
+  font-size: 1.8rem; /* slightly smaller */
+  text-align: center;
+  margin-bottom: 30px;
+  text-shadow: 2px 2px 6px rgba(0,0,0,0.7);
+}
+
+/* Syntax/variable box */
+.js-syntax-box {
+  background: rgba(255,255,255,0.2);
+  border: 1px solid rgba(255,255,255,0.25);
+  border-radius: 10px; /* slightly smaller */
+  padding: 15px; /* reduced padding */
+  margin-bottom: 20px; /* reduced margin */
+  backdrop-filter: blur(6px);
+  box-shadow: 0 3px 10px rgba(0,0,0,0.12);
+  transition: transform 0.2s ease-in-out, box-shadow 0.3s;
+}
+.js-syntax-box:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 5px 12px rgba(0,0,0,0.2);
+}
+
+/* Headings inside boxes */
+.js-syntax-box h2 {
+  margin-bottom: 10px; /* smaller */
+  font-size: 1.1rem; /* smaller */
+  color: #fff;
+  text-shadow: 1px 1px 3px rgba(0,0,0,0.6);
+}
+
+/* Code block */
+.js-syntax-box pre {
+  background: #1e1e1e;
+  color: #f8f8f2;
+  padding: 10px; /* reduced padding */
+  border-radius: 6px; /* slightly smaller */
+  overflow-x: auto;
+  font-family: "Courier New", monospace;
+  margin: 12px 0; /* reduced margin */
+  font-size: 13px; /* slightly smaller */
+}
+
+/* Lists */
+.js-syntax-box ul {
+  margin-left: 18px;
+}
+.js-syntax-box ul li {
+  margin-bottom: 6px;
+  font-size: 14px; /* smaller */
+}
+
+/* Demo button */
+.demo-btn {
+  padding: 10px 16px; /* reduced */
+  font-size: 14px;
+  background: #0078d7;
+  color: #fff;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+.demo-btn:hover {
+  background: #005bb5;
+  transform: translateY(-1px);
+}
+
+/* Next Button */
+.next-btn {
+  display: inline-block;
+  padding: 8px 16px; /* smaller */
+  font-size: 14px; /* smaller */
+  background: rgba(10, 34, 253, 0.85);
+  color: #fff;
+  border-radius: 6px;
+  text-decoration: none;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+.next-btn:hover {
+  background: rgba(29,44,253,0.95);
+  transform: translateY(-1px);
+}

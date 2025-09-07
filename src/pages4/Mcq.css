@@ -1,0 +1,165 @@
+/* Full page wrapper */
+.java-mcq-page {
+  max-width: 1000px;
+  min-height: 100vh;
+  margin: 0 auto;
+  padding: 30px;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  line-height: 1.7;
+  color: #ffffff;
+  text-align: center;
+  position: relative;
+
+  /* Background image */
+  background: url("https://images.unsplash.com/photo-1551033406-611cf9d25b71?auto=format&fit=crop&w=1470&q=80") no-repeat center center/cover;
+  background-blend-mode: overlay;
+}
+
+/* Back button top-left */
+.java-back-btn {
+  position: fixed;
+  top: 20px;
+  left: 20px;
+  padding: 10px 16px;
+  background: rgba(10, 34, 253, 0.85);
+  color: #fff;
+  border-radius: 6px;
+  text-decoration: none;
+  font-weight: 500;
+  transition: all 0.3s ease;
+  z-index: 1000;
+}
+.java-back-btn:hover {
+  background: rgba(29,44,253,0.95);
+}
+
+/* Page title */
+.java-mcq-page h1 {
+  font-size: 2rem;
+  margin-bottom: 30px;
+  text-shadow: 2px 2px 6px rgba(0,0,0,0.7);
+}
+
+/* MCQ content wrapper */
+.java-mcq-content {
+  background: rgba(255,255,255,0.1);
+  padding: 25px;
+  border-radius: 12px;
+  margin-top: 20px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+  backdrop-filter: blur(6px);
+}
+
+/* Question heading */
+.java-mcq-content h2 {
+  font-size: 1.3rem;
+  margin-bottom: 20px;
+  text-align: left;
+  text-shadow: 1px 1px 3px rgba(0,0,0,0.6);
+}
+
+/* Options wrapper */
+.java-mcq-options {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+/* Option button */
+.java-mcq-btn {
+  background: rgba(10,34,253,0.85);
+  color: #fff;
+  padding: 12px 18px;
+  border-radius: 8px;
+  border: none;
+  font-size: 1rem;
+  text-align: left;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.java-mcq-btn:hover {
+  background: rgba(29,44,253,0.95);
+  transform: translateY(-2px);
+}
+
+/* Selected option */
+.java-mcq-btn.selected {
+  background: #6dd5ed;
+  color: #000;
+}
+
+/* Option label (A/B/C/D) */
+.option-label {
+  font-weight: bold;
+  width: 20px;
+  display: inline-block;
+}
+
+/* Next / Finish button */
+.java-next-btn {
+  display: inline-block;
+  padding: 12px 24px;
+  margin-top: 20px;
+  background: rgba(10,34,253,0.85);
+  color: #fff;
+  border-radius: 8px;
+  border: none;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.java-next-btn:hover:not(:disabled) {
+  background: rgba(29,44,253,0.95);
+  transform: translateY(-2px);
+}
+
+.java-next-btn:disabled {
+  background: rgba(10,34,253,0.4);
+  cursor: not-allowed;
+}
+
+/* Score box */
+.score-box {
+  background: rgba(255,255,255,0.2);
+  border-radius: 12px;
+  padding: 25px;
+  margin-top: 20px;
+  max-width: 600px;
+  width: 100%;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+  backdrop-filter: blur(6px);
+  text-align: center;
+}
+
+/* Score heading */
+.score-box h2 {
+  margin-bottom: 15px;
+}
+
+/* Score paragraph */
+.score-box p {
+  margin-bottom: 20px;
+}
+
+/* Play Again button */
+.java-play-again-btn {
+  display: inline-block;
+  padding: 14px 22px;
+  background: #ff6b6b;
+  color: white;
+  border-radius: 6px;
+  font-weight: bold;
+  cursor: pointer;
+  border: none;
+  transition: all 0.3s ease;
+}
+
+.java-play-again-btn:hover {
+  background: #ff4757;
+  transform: translateY(-2px);
+}

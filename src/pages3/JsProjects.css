@@ -1,0 +1,106 @@
+/* JsProjects.css */
+
+/* Main wrapper */
+.projects-page {
+  margin: 0 auto;
+  padding: 30px;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  line-height: 1.7;
+  color: #fff;
+  position: relative;
+}
+
+/* Back button */
+.projects-btn {
+  position: fixed;
+  top: 10px;
+  left: 10px;
+  z-index: 1000;
+  display: inline-block;
+  padding: 10px 16px;
+  background: rgba(10, 34, 253, 0.85);
+  color: #fff;
+  border-radius: 6px;
+  text-decoration: none;
+  font-weight: 500;
+  transition: 0.3s;
+}
+.projects-btn:hover {
+  background: rgba(29, 44, 253, 0.95);
+}
+
+/* Page title */
+.projects-page h1 {
+  font-size: 2rem;
+  text-align: center;
+  margin-bottom: 30px;
+  text-shadow: 1px 1px 4px rgba(0,0,0,0.7);
+}
+
+/* Project/Practice boxes */
+.projects-box {
+  background: rgba(255, 255, 255, 0.25);
+  border: 1px solid rgba(255,255,255,0.3);
+  border-radius: 12px;
+  padding: 20px;
+  margin-bottom: 25px;
+  backdrop-filter: blur(6px);
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+  transition: transform 0.2s ease-in-out, box-shadow 0.3s;
+}
+.projects-box:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 16px rgba(0,0,0,0.25);
+}
+
+/* Headings inside boxes */
+.projects-box h2 {
+  margin-bottom: 12px;
+  color: #fff;
+  text-shadow: 1px 1px 3px rgba(0,0,0,0.6);
+}
+
+/* Lists inside boxes */
+.projects-box ul {
+  margin-left: 20px;
+}
+.projects-box ul li {
+  margin-bottom: 8px;
+}
+
+/* Demo button inside box */
+.demo-box {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 10px;
+  width: 140px;
+  height: 40px;
+  background: #0078d7;
+  color: #fff;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+.demo-box:hover {
+  background: #005bb5;
+  transform: translateY(-2px);
+}
+
+/* Next Button */
+.next-btn {
+  display: inline-block;
+  padding: 10px 18px;
+  background: rgba(10, 34, 253, 0.85);
+  color: #fff;
+  border-radius: 6px;
+  text-decoration: none;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+.next-btn:hover {
+  background: rgba(29,44,253,0.95);
+  transform: translateY(-2px);
+}

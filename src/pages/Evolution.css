@@ -1,0 +1,90 @@
+/* Whole page design */
+.evolution-page {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  padding: 40px;
+  background: linear-gradient(135deg, #1e3c72, #2a5298);
+  color: #fff;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Heading */
+.evolution-page h1 {
+  font-size: 2.8rem;
+  margin-bottom: 20px;
+  color: #ffcc00;
+  text-align: center;
+}
+
+/* Main container */
+.evolution-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 20px;
+  width: 100%;
+  max-width: 900px;
+  justify-items: center;
+}
+
+/* Content box */
+.evolution-box {
+  background: rgba(255, 255, 255, 0.08);
+  padding: 25px;
+  border-radius: 15px;
+  backdrop-filter: blur(8px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.4);
+  text-align: left;
+  line-height: 1.8;
+}
+
+/* Subheadings */
+.evolution-box h2,
+.evolution-box h3 {
+  margin-top: 18px;
+  margin-bottom: 10px;
+  color: #00e5ff;
+}
+
+/* List */
+.evolution-box ul {
+  padding-left: 20px;
+}
+
+.evolution-box li {
+  margin-bottom: 10px;
+}
+
+/* Code block */
+.evolution-box pre {
+  background: #1a1a1a;
+  color: #00ff99;
+  padding: 12px;
+  border-radius: 8px;
+  margin-top: 12px;
+  overflow-x: auto;
+  font-size: 0.95rem;
+}
+
+/* Back button */
+.evolution-btn {
+  position: absolute;
+  top: 20px;
+  left: 20px;
+  display: inline-block;
+  padding: 10px 18px;
+  background: #ff4b2b;
+  color: white;
+  text-decoration: none;
+  border-radius: 8px;
+  font-weight: bold;
+  transition: 0.3s ease;
+  text-align: center;
+}
+
+.evolution-btn:hover {
+  background: #ff416c;
+  transform: scale(1.05);
+}

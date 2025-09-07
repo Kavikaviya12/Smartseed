@@ -1,0 +1,102 @@
+/* Main wrapper */
+.texts-page {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 30px;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  line-height: 1.7;
+  color: #ffffff;
+}
+
+/* Back button */
+.texts-btn {
+  position: fixed;          /* Always stick to viewport */
+  top: 20px;                /* 20px from top */
+  left: 20px;               /* 20px from left */
+  z-index: 1000;            /* stays above other elements */
+  padding: 8px 14px;
+  background: rgba(10, 34, 253, 0.7);
+  color: #fff;
+  border-radius: 6px;
+  text-decoration: none;
+  font-size: 14px;
+  transition: 0.3s;
+}
+.texts-btn:hover {
+  background: rgba(29, 44, 253, 0.9);
+}
+
+/* Title */
+.texts-page h1 {
+  font-size: 2rem;
+  color: #222;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+/* Section Box */
+/* Section Box - Transparent Card */
+.texts-box {
+  background: transparent;  /* 🔹 Transparent background */
+  border: 1px solid rgba(255, 255, 255, 0.3); /* light transparent border */
+  border-radius: 12px;
+  padding: 20px;
+  background-color: #ffffff34;
+  margin-bottom: 25px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15); /* subtle shadow for visibility */
+  transition: transform 0.2s ease-in-out, box-shadow 0.3s;
+  backdrop-filter: blur(6px); /* 🔹 Optional glass effect */
+}
+.texts-box:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.25);
+}
+
+.texts-box h2 {
+  margin-bottom: 12px;
+  color: #000000;
+}
+
+/* Lists */
+.texts-box ul {
+  margin-left: 20px;
+}
+.texts-box ul li {
+  margin-bottom: 6px;
+}
+
+/* Code blocks */
+.texts-box pre {
+  background: #1e1e1e;
+  color: #f8f8f2;
+  padding: 14px;
+  border-radius: 8px;
+  overflow-x: auto;
+  margin: 15px 0;
+  font-family: "Courier New", Courier, monospace;
+  font-size: 14px;
+}
+
+/* Inline code */
+.texts-box code {
+  background: #eee;
+  padding: 2px 6px;
+  border-radius: 4px;
+  font-family: monospace;
+}
+
+/* Highlight tip box */
+.texts-box:last-child {
+  background: #f9f9ff;
+  border-left: 5px solid #6c63ff;
+}
+
+/* Demo examples (optional) */
+.text-demo, .bg-demo {
+  width: 100%;
+  max-width: 200px;
+  height: 60px;
+  margin: 8px 0;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}

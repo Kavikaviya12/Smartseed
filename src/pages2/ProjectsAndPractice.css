@@ -1,0 +1,92 @@
+/* Main wrapper */
+.projects-page {
+  margin: 0 auto;
+  padding: 30px;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  line-height: 1.7;
+  color: #fff;
+  position: relative;
+  text-align: center; /* Center all content */
+}
+
+/* Back button */
+.projects-btn {
+  position: fixed;
+  top: 10px;
+  left: 10px;
+  z-index: 1000;
+  display: inline-block;
+  padding: 10px 16px;
+  background: rgba(10, 34, 253, 0.8);
+  color: #fff;
+  border-radius: 6px;
+  text-decoration: none;
+  font-size: 15px;
+  font-weight: 500;
+  transition: 0.3s;
+}
+.projects-btn:hover {
+  background: rgba(29, 44, 253, 0.95);
+}
+
+/* Cards / Boxes */
+.projects-box {
+  background: rgba(255, 255, 255, 0.2); /* Slightly transparent */
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  border-radius: 12px;
+  padding: 20px;
+  margin: 20px auto; /* Center horizontally */
+  width: 800px; 
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+  backdrop-filter: blur(6px);
+  transition: transform 0.2s ease-in-out, box-shadow 0.3s;
+}
+.projects-box:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 16px rgba(0,0,0,0.25);
+}
+
+.projects-box h2 {
+  margin-bottom: 12px;
+  color: #000;
+}
+
+/* Code blocks */
+.projects-box pre {
+  background: #1e1e1e;
+  color: #f8f8f2;
+  padding: 14px;
+  border-radius: 8px;
+  overflow-x: auto;
+  margin: 15px 0;
+  font-family: "Courier New", Courier, monospace;
+  font-size: 14px;
+}
+
+/* Lists */
+.projects-box ul {
+  margin-left: 20px;
+  text-align: left; /* Align list items to left */
+}
+
+.projects-box ul li {
+  margin-bottom: 8px;
+}
+
+/* Demo Box */
+.demo-box {
+  width: 150px;
+  height: 80px;
+  background: #0078d7;
+  border-radius: 8px;
+  display: inline-flex; /* inline-flex to center inside page */
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: transform 0.3s, background-color 0.3s;
+  margin: 10px auto; /* Center demo box */
+}
+.demo-box:hover {
+  transform: scale(1.1) rotate(5deg);
+  background-color: #ff6f61;
+}

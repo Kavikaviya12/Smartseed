@@ -1,0 +1,111 @@
+.anim-page {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 30px;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  line-height: 1.7;
+  color: #fff;
+  position: relative;
+}
+
+/* Back Button */
+.anim-btn {
+  position: fixed;
+  top: 10px;
+  left: 10px;
+  z-index: 1000;
+  display: inline-block;
+  padding: 10px 16px;
+  background: rgba(10, 34, 253, 0.8);
+  color: #fff;
+  border-radius: 6px;
+  text-decoration: none;
+  font-size: 15px;
+  font-weight: 500;
+  transition: 0.3s;
+}
+.anim-btn:hover {
+  background: rgba(29, 44, 253, 0.95);
+}
+
+/* Cards */
+.anim-box {
+  background: #ffffff34;
+  border: 1px solid rgba(255,255,255,0.3);
+  border-radius: 12px;
+  padding: 20px;
+  margin-bottom: 25px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+  backdrop-filter: blur(6px);
+  transition: transform 0.2s ease-in-out, box-shadow 0.3s;
+}
+.anim-box:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 16px rgba(0,0,0,0.25);
+}
+.anim-box h2 {
+  margin-bottom: 12px;
+  color: #000;
+}
+
+/* Code blocks */
+.anim-box pre {
+  background: #1e1e1e;
+  color: #f8f8f2;
+  padding: 14px;
+  border-radius: 8px;
+  overflow-x: auto;
+  margin: 15px 0;
+  font-family: "Courier New", Courier, monospace;
+  font-size: 14px;
+}
+
+/* Demo Styles */
+.demo-transition {
+  background: #0078d7;
+  color: white;
+  padding: 14px 20px;
+  border-radius: 6px;
+  display: inline-block;
+  cursor: pointer;
+  transition: background-color 0.5s ease, transform 0.3s ease;
+}
+.demo-transition:hover { background-color: #ff6f61; transform: scale(1.1); }
+
+@keyframes bounce {
+  0%,100% { transform: translateY(0); }
+  50% { transform: translateY(-20px); }
+}
+.demo-animation {
+  background: #28a745;
+  color: white;
+  padding: 14px 20px;
+  border-radius: 6px;
+  display: inline-block;
+  animation: bounce 1s infinite;
+  margin-top: 10px;
+}
+
+.demo-hover {
+  background: #ff9f1c;
+  padding: 14px 20px;
+  border-radius: 6px;
+  display: inline-block;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.demo-hover:hover { transform: rotate(-5deg) scale(1.05); box-shadow: 0 6px 12px rgba(0,0,0,0.3); }
+
+@keyframes fadeIn {
+  0% { opacity: 0; transform: translateY(20px); }
+  100% { opacity: 1; transform: translateY(0); }
+}
+.demo-fade { background: #6c63ff; color: white; padding: 14px 20px; border-radius: 6px; animation: fadeIn 1s ease forwards; margin-top: 10px; }
+
+@keyframes slideRight { 0% { transform: translateX(-100%); } 100% { transform: translateX(0); } }
+.demo-slide { background: #ff3e96; color: white; padding: 14px 20px; border-radius: 6px; animation: slideRight 1s ease-out forwards; margin-top: 10px; display: inline-block; }
+
+.demo-combined {
+  background: purple; color: white; padding: 14px 20px; border-radius: 6px; display: inline-block;
+  transition: transform 0.3s, background 0.3s, box-shadow 0.3s;
+}
+.demo-combined:hover { transform: rotate(15deg) scale(1.1); background: pink; box-shadow: 0 10px 20px rgba(0,0,0,0.4); }

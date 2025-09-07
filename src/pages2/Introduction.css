@@ -1,0 +1,119 @@
+/* Whole page design */
+.intro-page {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  min-height: 100vh;
+  padding: 60px 20px 40px;
+  background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+  color: #fff;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  box-sizing: border-box;
+}
+
+/* Page title */
+.intro-page h1 {
+  font-size: 3rem;
+  margin-bottom: 30px;
+  color: #ffcc00;
+  text-align: center;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+/* Single content box */
+.intro-box {
+  background: rgba(255, 255, 255, 0.08);
+  padding: 28px 24px;
+  border-radius: 15px;
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.45);
+  text-align: left;
+  line-height: 1.75;
+  width: 100%;
+  max-width: 950px;
+  color: #f1f1f1;
+}
+
+/* Subheadings */
+.intro-box h2,
+.intro-box h3 {
+  margin-top: 18px;
+  margin-bottom: 12px;
+  color: #00e5ff;
+  font-weight: 600;
+}
+
+/* Paragraph */
+.intro-box p {
+  margin-bottom: 12px;
+  font-size: 1rem;
+}
+
+/* List */
+.intro-box ul {
+  padding-left: 20px;
+  margin: 12px 0;
+}
+
+.intro-box li {
+  margin-bottom: 10px;
+  font-size: 0.95rem;
+}
+
+/* Inline code */
+.intro-box code {
+  background: rgba(0, 0, 0, 0.6);
+  color: #00ff99;
+  padding: 2px 6px;
+  border-radius: 6px;
+  font-size: 0.9rem;
+  font-family: "Courier New", monospace;
+}
+
+/* Back button - fixed top-left */
+.intro-btn {
+  position: fixed;
+  top: 20px;
+  left: 20px;
+  padding: 10px 18px;
+  background: #ff4b2b;
+  color: white;
+  text-decoration: none;
+  border-radius: 8px;
+  font-weight: bold;
+  transition: 0.3s ease;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+  z-index: 1000;
+}
+
+.intro-btn:hover {
+  background: #ff416c;
+  transform: scale(1.05);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .intro-page h1 {
+    font-size: 2.2rem;
+    margin-bottom: 20px;
+  }
+
+  .intro-box {
+    padding: 20px 16px;
+  }
+
+  .intro-box h2, .intro-box h3 {
+    font-size: 1.2rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .intro-btn {
+    padding: 8px 14px;
+    font-size: 0.9rem;
+  }
+}

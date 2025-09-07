@@ -1,0 +1,24 @@
+.splash-container {
+  position: fixed;       /* screen la fix aagum */
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;      /* scroll bar illa */
+  background: #ffffff;   /* background color or image */
+  animation: fadeIn 3s ease-in-out forwards;  /* fade-in container */
+}
+
+.splash-logo {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;     /* full screen fill pannum, distortion illa */
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}

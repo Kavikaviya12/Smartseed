@@ -1,0 +1,100 @@
+/* Introduction page wrapper */
+.introduction-page {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 30px;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  line-height: 1.7;
+  color: #ffffff;
+  position: relative;
+
+  /* Background image */
+  background: url("https://images.unsplash.com/photo-1551033406-611cf9d25b71?auto=format&fit=crop&w=1470&q=80") no-repeat center center/cover;
+  background-blend-mode: overlay;
+}
+
+/* Back button top-left */
+.introduction-back-btn {
+  position: fixed;
+  top: 10px;
+  left: 10px;
+  display: inline-block;
+  padding: 10px 16px;
+  background: rgba(10, 34, 253, 0.85);
+  color: #fff;
+  border-radius: 6px;
+  text-decoration: none;
+  font-weight: 500;
+  transition: all 0.3s ease;
+  z-index: 1000;
+}
+.introduction-back-btn:hover {
+  background: rgba(29,44,253,0.95);
+}
+
+/* Page title */
+.introduction-page h1 {
+  font-size: 2rem;
+  text-align: center;
+  margin-bottom: 30px;
+  text-shadow: 2px 2px 6px rgba(0,0,0,0.7);
+}
+
+/* Box for content */
+.introduction-box {
+  background: rgba(255,255,255,0.25);
+  border: 1px solid rgba(255,255,255,0.3);
+  border-radius: 12px;
+  padding: 20px;
+  margin-bottom: 25px;
+  backdrop-filter: blur(6px);
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+  transition: transform 0.2s ease-in-out, box-shadow 0.3s;
+}
+.introduction-box:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 16px rgba(0,0,0,0.25);
+}
+
+/* Headings inside box */
+.introduction-box h2 {
+  margin-bottom: 12px;
+  color: #fff;
+  text-shadow: 1px 1px 3px rgba(0,0,0,0.6);
+}
+
+/* Code block */
+.introduction-box pre {
+  background: #1e1e1e;
+  color: #f8f8f2;
+  padding: 12px;
+  border-radius: 8px;
+  overflow-x: auto;
+  margin: 15px 0;
+  font-family: "Courier New", Courier, monospace;
+  font-size: 14px;
+}
+
+/* Lists */
+.introduction-box ul {
+  margin-left: 20px;
+}
+.introduction-box ul li {
+  margin-bottom: 8px;
+}
+
+/* Next button */
+.next-btn {
+  display: inline-block;
+  padding: 10px 18px;
+  background: rgba(10, 34, 253, 0.85);
+  color: #fff;
+  border-radius: 6px;
+  text-decoration: none;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+.next-btn:hover {
+  background: rgba(29,44,253,0.95);
+  transform: translateY(-2px);
+}

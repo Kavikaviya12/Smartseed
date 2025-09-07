@@ -1,0 +1,96 @@
+/* Main wrapper */
+.colors-page {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 30px;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background: #fdfdfd;
+  line-height: 1.7;
+  color: #333;
+}
+
+/* Back button */
+.colors-btn {
+  display: inline-block;
+  padding: 8px 14px;
+  margin-bottom: 20px;
+  background: #333;
+  color: #fff;
+  border-radius: 6px;
+  text-decoration: none;
+  font-size: 14px;
+  transition: 0.3s;
+}
+.colors-btn:hover {
+  background: #555;
+}
+
+/* Title */
+.colors-page h1 {
+  font-size: 2rem;
+  color: #222;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+/* Section Box */
+.colors-box {
+  background: #fff;
+  border: 1px solid #ddd;
+  border-radius: 12px;
+  padding: 20px;
+  margin-bottom: 25px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.06);
+  transition: transform 0.2s ease-in-out;
+}
+.colors-box:hover {
+  transform: translateY(-3px);
+}
+.colors-box h2 {
+  margin-bottom: 12px;
+  color: #444;
+}
+
+/* Lists */
+.colors-box ul {
+  margin-left: 20px;
+}
+.colors-box ul li {
+  margin-bottom: 6px;
+}
+
+/* Code blocks */
+.colors-box pre {
+  background: #1e1e1e;
+  color: #f8f8f2;
+  padding: 14px;
+  border-radius: 8px;
+  overflow-x: auto;
+  margin: 15px 0;
+  font-family: "Courier New", Courier, monospace;
+  font-size: 14px;
+}
+
+/* Inline code */
+.colors-box code {
+  background: #eee;
+  padding: 2px 6px;
+  border-radius: 4px;
+  font-family: monospace;
+}
+
+/* Highlight tip box */
+.colors-box:last-child {
+  background: #f9f9ff;
+  border-left: 5px solid #6c63ff;
+}
+
+/* Demo examples (optional) */
+.color-demo, .bg-demo {
+  width: 100%;
+  max-width: 200px;
+  height: 60px;
+  margin: 8px 0;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}

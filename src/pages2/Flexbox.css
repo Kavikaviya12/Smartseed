@@ -1,0 +1,82 @@
+.flexbox-page {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 30px;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  line-height: 1.7;
+  color: #ffffff;
+}
+
+.flexbox-btn {
+  position: absolute;
+  top: 20px;
+  left: 20px;
+  display: inline-block;
+  padding: 8px 14px;
+  background: rgba(10, 34, 253, 0.7);
+  color: #fff;
+  border-radius: 6px;
+  text-decoration: none;
+  font-size: 14px;
+  transition: 0.3s;
+}
+.flexbox-btn:hover {
+  background: rgba(29, 44, 253, 0.9);
+}
+
+.flexbox-page h1 {
+  font-size: 2rem;
+  color: #222;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+.flexbox-box {
+  background: #ffffff34;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  border-radius: 12px;
+  padding: 20px;
+  margin-bottom: 25px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  backdrop-filter: blur(6px);
+  transition: transform 0.2s ease-in-out, box-shadow 0.3s;
+}
+.flexbox-box:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.25);
+}
+
+.flexbox-box h2 {
+  margin-bottom: 12px;
+  color: #000000;
+}
+
+.flexbox-box pre {
+  background: #1e1e1e;
+  color: #f8f8f2;
+  padding: 14px;
+  border-radius: 8px;
+  overflow-x: auto;
+  margin: 15px 0;
+  font-family: "Courier New", Courier, monospace;
+  font-size: 14px;
+}
+
+/* Demo Section */
+.demo-container {
+  display: flex;
+  gap: 12px;
+  border: 2px dashed #6c63ff;
+  padding: 20px;
+  border-radius: 8px;
+  background: rgba(255, 255, 255, 0.05);
+}
+
+.demo-item {
+  background: #6c63ff;
+  color: white;
+  padding: 20px;
+  border-radius: 8px;
+  font-weight: bold;
+  text-align: center;
+}

@@ -1,0 +1,84 @@
+/* Full page container */
+.java-page {
+  min-height: 100vh; /* Full viewport height */
+  background: linear-gradient(
+      135deg,
+      rgba(0, 0, 0, 0.8),
+      rgba(109, 213, 237, 0.8)
+    ),
+    url("https://files.123freevectors.com/wp-content/original/131396-light-color-polygonal-abstract-background-vector-illustration.jpg");
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 40px 20px;
+  font-family: "Poppins", sans-serif;
+  position: relative;
+}
+
+/* Page heading */
+.java-title {
+  font-size: 2.5rem;
+  color: white;
+  margin-bottom: 40px;
+  text-shadow: 1px 1px 4px rgba(0, 0, 0, 0.3);
+  text-align: center;
+}
+
+/* Back/Home Button */
+.java-back-btn {
+  position: absolute;
+  top: 20px;
+  left: 20px;
+  background: white;
+  color: #2193b0;
+  padding: 10px 16px;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: bold;
+  text-decoration: none;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+  z-index: 1000;
+}
+
+.java-back-btn:hover {
+  background: #2193b0;
+  color: white;
+  transform: scale(1.05);
+}
+
+/* Grid container for topic buttons */
+.java-buttons {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 20px;
+  width: 100%;
+  max-width: 900px;
+}
+
+/* Individual topic buttons */
+.java-btn {
+  background: white;
+  padding: 18px 20px;
+  border-radius: 12px;
+  text-align: center;
+  font-size: 18px;
+  font-weight: 600;
+  text-decoration: none;
+  color: #333;
+  box-shadow: 0 6px 12px rgba(0,0,0,0.15);
+  transition: all 0.3s ease;
+  width: 100%; /* Full width of grid column */
+  box-sizing: border-box;
+}
+
+.java-btn:hover {
+  background: #6dd5ed;
+  color: white;
+  transform: translateY(-5px);
+}
